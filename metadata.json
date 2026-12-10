@@ -1,0 +1,6 @@
+{
+  "name": "Vice Syndicate: The World Is Yours (1986)",
+  "description": "An open-world 1980s South Florida crime simulation blending Scarface empire building and Grand Theft Auto gameplay with 3D driving, shootouts, police pursuits, DynaTAC brick phone, turf wars, casino, and synthwave radio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
